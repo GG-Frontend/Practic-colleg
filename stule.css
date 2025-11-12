@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    padding: 25px 0px;
+    justify-content: space-between;
+    height: 78px;
+    h3{
+        font-weight: 500;
+        color: 2D2D2D;
+        font-size: 19px;
+        text-shadow: red  1px 0px 2px;
+    }
+    ul{
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        li{
+            font-size: 16px;
+            font-weight: 400;
+            &:hover{
+                text-shadow:    aqua  1px 1px 2px,
+                                red      1.5px 1px 0px;
+                transform: translateY(-5px);
+            }
+            a{
+                color: black;
+                font-family:  Courier;
+                text-decoration: none;
+                opacity: 0.6;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+main{
+    width: 100%;
+    max-width: 1280PX;
+    height: 444px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    .osnov{
+        padding: 30px 0px;
+        width: 620px;
+        height: 328px;
+        section{
+            height: 202px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            h4{
+                height: 30px;
+                font-size: 14px;
+                color: #2D2D2D;
+            }
+            h1{
+                height: 70px;
+                color: #2D2D2D;
+                font-size: 40px;
+                font-family: sans-serif;
+                padding-left: 2px;
+            }
+            p{
+                width: 450px;
+                height: 54px;
+                font-size: 16px;
+                opacity: 0.7;
+                font-family:sans-serif ;
+            }
+        }
+        button{
+            width: 211px;
+            height: 78px;
+            background-color: black;
+            border:none;
+            color: aliceblue;
+            font-size: 26px;
+            font-family: sans-serif;
+            cursor: pointer;
+            box-shadow: rgb(104, 21, 21) 4px 2px 4px;
+        }
+    }
+    aside{
+        margin: 0px 0px;
+    }
+}
+footer{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    height: 140px;
+    ul{
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+    }
+}
